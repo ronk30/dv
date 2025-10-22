@@ -28,3 +28,26 @@ If on windows, head over to the "release" section and get the latest windows bui
 ```bash
 dv.exe <directory-to-scan> --save-and-host <directory-to-store-plot>
 ```
+
+Python-Based Interactive Visualization
+-----------
+
+In addition to the D3.js-based web visualization, dv now includes a Python-based visualization module using Plotly for enhanced interactivity:
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Visualize scan results
+python python/visualization/integration_example.py scan.json -o output.html --summary
+```
+
+Features:
+- **Interactive Sunburst Chart**: Fully interactive Plotly-based visualization
+- **Dual Metrics**: Toggle between size (bytes) and file count views
+- **Age-Based Fading**: Visualize file age with adjustable opacity sliders
+- **Multiple Themes**: 8 color schemes (Viridis, Blues, Greens, etc.)
+- **Rich Tooltips**: Hover to see detailed path, size, count, and modification time
+- **Standalone HTML**: Export portable HTML files that work offline
+
+See [python/visualization/README.md](python/visualization/README.md) for detailed documentation.
